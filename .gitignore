@@ -1,0 +1,9 @@
+*.exe
+*.out
+*.o
+*.elf
+*.map
+*.log
+Debug/
+Release/
+.DS_Store
